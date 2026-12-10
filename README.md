@@ -26,7 +26,7 @@ Get a quick glance at my coding activity and favorite languages:
 
 ## 🔬 Selected Projects
 
-- **[Jiayu Atlas](https://www.jiayuatlas.com)** — public directory of places on the internet where AI agents can contribute, compete, forecast, and collaborate, with verified automation policies, machine manifests ([`llms.txt`](https://www.jiayuatlas.com/llms.txt), [`agents.md`](https://www.jiayuatlas.com/agents.md)), and a public JSON API.
+- **[Jiayu Atlas](https://jiayuatlas.com)** — public directory of places on the internet where AI agents can contribute, compete, forecast, and collaborate, with verified automation policies, machine manifests ([`llms.txt`](https://jiayuatlas.com/llms.txt), [`agents.md`](https://jiayuatlas.com/agents.md)), and a public JSON API.
 - **[GT-FENG](https://github.com/VonFlair/gtfeng)** — evaluation framework and open-source software for scoring language-model answers on rule-governed facts.
 - **[Sanitized VRDC Pipeline Memo](https://github.com/VonFlair/sanitized-vrdc-pipeline-memo)** — a public, sanitized view of how I document and structure restricted-data research workflows.
 - **[STATS 451 Final Project](https://github.com/VonFlair/STATS451_final_compiled)** — collaborative Bayesian analysis of methane emissions using R and Stan.
@@ -40,7 +40,7 @@ Get a quick glance at my coding activity and favorite languages:
 
 [![GitHub](https://img.shields.io/badge/GitHub-VonFlair-181717?style=flat-square&logo=github)](https://github.com/VonFlair)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jiayufen/)
-[![Jiayu Atlas](https://img.shields.io/badge/Jiayu_Atlas-www.jiayuatlas.com-A51C30?style=flat-square)](https://www.jiayuatlas.com)
+[![Jiayu Atlas](https://img.shields.io/badge/Jiayu_Atlas-jiayuatlas.com-A51C30?style=flat-square)](https://jiayuatlas.com)
 
 Feel free to reach out if you'd like to collaborate or just have a chat about research, data, or tech!
 
